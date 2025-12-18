@@ -40,23 +40,29 @@ export default function App() {
     <div>
       {/* Chatbotin avauspainike */}
       <button
-        onClick={() => setOpen(!open)}
-        style={{
-          position: "fixed",
-          right: 20,
-          bottom: 20,
-          borderRadius: "50%",
-          width: 60,
-          height: 60,
-          backgroundColor: "#0057b8",
-          color: "white",
-          border: "none",
-          fontSize: 24,
-          cursor: "pointer"
-        }}
-      >
-        💬
-      </button>
+  onClick={() => setOpen(!open)}
+  style={{
+    position: "fixed",
+    right: 20,
+    bottom: 20,
+    width: 60,
+    height: 60,
+    borderRadius: "50%",
+    backgroundColor: "#0057b8",
+    border: "none",
+    cursor: "pointer",
+
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+
+    fontSize: 26,
+    padding: 0
+  }}
+>
+  💬
+</button>
+
 
       {/* Chatbot-ikkuna */}
       {open && (
@@ -86,7 +92,7 @@ export default function App() {
               fontWeight: "bold"
             }}
           >
-            Riveria AI Chatbot
+            AI Chatbot
           </div>
 
           {/* Viestialue */}
@@ -105,7 +111,7 @@ export default function App() {
                     padding: "6px 10px",
                     borderRadius: 8,
                     backgroundColor:
-                      msg.sender === "user" ? "#d1e7ff" : "#f1f1f1"
+                      msg.sender === "user" ? "#d1e7ff" : "#9e9e9eff"
                   }}
                 >
                   {msg.text}

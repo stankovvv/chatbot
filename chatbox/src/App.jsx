@@ -60,7 +60,8 @@ export default function App() {
     padding: 0
   }}
 >
-  💬
+  <span style={{ lineHeight: 1 }}>💬</span>
+
 </button>
 
 
